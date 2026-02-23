@@ -1,1 +1,1 @@
-LINE=branch2_commit3
+LINE=merged_branch1_and_branch2
